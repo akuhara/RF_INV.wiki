@@ -1,7 +1,7 @@
 # RF_INV: A Fortran Program for Trans-Dimensional Inversion of Receiver Functions
 ## Before Use
 * Terms of Use
-* [Requirement]()
+* [Requirement](https://github.com/akuhara/RF_INV/wiki/Requirement)
 * Compile
 
 ## Theory
