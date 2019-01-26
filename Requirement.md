@@ -1,0 +1,3 @@
+* FFTW
+* LAPACK
+* Open MPI
