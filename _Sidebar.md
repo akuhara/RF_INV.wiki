@@ -1,5 +1,5 @@
 ### Language
 
-[English](https://github.com/akuhara/RF_INV/wiki/RF_INV)
+[English](https://github.com/akuhara/RF_INV/wiki)
 
 [日本語](https://github.com/akuhara/RF_INV/wiki/RF_INV-JP)
