@@ -1,8 +1,8 @@
 # RF_INV: レシーバ関数Trans-dimensional inversionのためのFortranプログラム
 ## 使用前の準備
 * [使用条件](https://github.com/akuhara/RF_INV/wiki/Terms-of-Use-JP)
-* [必要な環境](https://github.com/akuhara/RF_INV/wiki/Requirement_JP)
-* [Compile](https://github.com/akuhara/RF_INV/wiki/Compile)
+* [必要な環境](https://github.com/akuhara/RF_INV/wiki/Requirement-JP)
+* [コンパイル](https://github.com/akuhara/RF_INV/wiki/Compile-JP)
 
 ## 理論
 * Introduction
