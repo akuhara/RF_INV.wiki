@@ -8,4 +8,4 @@
 また，並列計算のために，Open MPIを使用する．
 * [Open MPI](https://www.open-mpi.org/)
 
-GNU fortran compiler (いわゆる `gfortran`)を用いてOpen MPI をコンパイルすることを推奨する．その場合，`Makefile`すでに書かれているコンパイラのオプションをそのまま使用することができる．
+GNU フォートランコンパイラ (いわゆる `gfortran`)を用いてOpen MPI をコンパイルすることを推奨する．その場合，`Makefile`すでに書かれているコンパイラのオプションをそのまま使用することができる．
