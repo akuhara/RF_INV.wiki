@@ -1,4 +1,4 @@
-### Language
+# Home
 
 [English](https://github.com/akuhara/RF_INV/wiki)
 
