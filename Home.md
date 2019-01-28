@@ -2,7 +2,7 @@
 ## Before Use
 * Terms of Use
 * [Requirement](https://github.com/akuhara/RF_INV/wiki/Requirement)
-* Compile
+* [Compile](https://github.com/akuhara/RF_INV/wiki/Compile)
 
 ## Theory
 * Introduction
