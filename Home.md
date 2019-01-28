@@ -6,7 +6,7 @@
 
 ## Theory
 * Introduction
-* Model Parameters
+* [Model Parameters](https://github.com/akuhara/RF_INV/wiki/Model-Parameters)
 * [Forward Computation](https://github.com/akuhara/RF_INV/wiki/Forward-Computation)
 * Prior Probability
 * Likelihood
