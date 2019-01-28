@@ -7,15 +7,15 @@
 ## Theory
 * Introduction
 * Model Parameters
-* Forward Computation
+* [Forward Computation](https://github.com/akuhara/RF_INV/wiki/Forward-Computation)
 * Prior Probability
 * Likelihood
 * Reversible-Jump Markov-Chain Monte Carlo
 * Parallel Tempering
 
 ## How to Use
-* Input Files
+* [Input Files](https://github.com/akuhara/RF_INV/wiki/Input-Files)
 * Execute Program
-* Output Files
+* [Output Files](https://github.com/akuhara/RF_INV/wiki/Output-Files)
 * Utility Programs
 
