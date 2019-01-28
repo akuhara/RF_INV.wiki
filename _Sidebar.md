@@ -1,0 +1,1 @@
+[Japanese](https://github.com/akuhara/RF_INV/wiki/Terms-of-Use-JP)
