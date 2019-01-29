@@ -6,7 +6,7 @@ A parameter file, in which other input files and tuning parameters are specified
 ### Example
 
 ```
-# Example of parameter file for RF_INV (params.in)
+# Example of a parameter file for RF_INV (params.in)
 #
 # Output directory (must exist)
 Out
@@ -53,7 +53,10 @@ Out
 #          A header 'delta' is required to be common for all input waveforms. 
 KMB06_120_150_a8.0_MC3.sac 
 # Start/End time
+#    Note: Direct P is assumed to arrive at t=0  
 -1.0 10.0
+# Forward computation mode (0: w/o deconvolution, 1: w/ deconvolution)
+1
 # Station depth (km below the sea surface)
 #    Note: A station is assumed to be located on the seafloor. 
 2.499
@@ -91,7 +94,7 @@ KMB06.vel.formatted
 0.02
 # standard deviation for dVp proposal
 0.02
-# standard deviation for noise sigma
+# standard deviation for noise sigma proposal 
 0.005
 #
 #---------------------------------------------------------
