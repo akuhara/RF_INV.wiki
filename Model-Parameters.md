@@ -1,6 +1,5 @@
 # Model Parameters
-
-The program carries out MCMC sampling to evaluate the posterior probability distribution regarding the following parameters: 
+With given dataset  <img src="https://latex.codecogs.com/gif.latex?\boldmath{d}=\bigl(\begin{smallmatrix}&space;\boldmath{u_1}^T&space;&&space;\cdots&space;&&space;\boldmath{u_m}^T&space;\end{smallmatrix}\bigr)^T" title="\boldmath{d}=\bigl(\begin{smallmatrix} \boldmath{u_1}^T & \cdots & \boldmath{u_m}^T \end{smallmatrix}\bigr)^T" /> , where  <img src="https://latex.codecogs.com/gif.latex?\mbox{\boldmath{$u_j$}}" title="\mbox{\boldmath{$u_j$}}" />  is a time series of the jth receiver function, the program carries out MCMC sampling to evaluate the posterior probability distribution regarding the following parameters: 
 * Number of layer interfaces (<img src="https://latex.codecogs.com/gif.latex?k" title="k" />)
 * Depth of each layer interface (<img src="https://latex.codecogs.com/gif.latex?z_i,&space;i=1&space;\cdots&space;k" title="z_i, i=1 \cdots k" />)
 * S-wave velocity anomaly of each layer interface (relative to a reference velocity model; <img src="https://latex.codecogs.com/gif.latex?dV_S_i,&space;i=1&space;\cdots&space;k&plus;1" title="dV_S_i, i=1 \cdots k+1" />)
