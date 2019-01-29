@@ -9,7 +9,7 @@
 * [Model Parameters](https://github.com/akuhara/RF_INV/wiki/Model-Parameters)
 * [Forward Computation](https://github.com/akuhara/RF_INV/wiki/Forward-Computation)
 * [Prior Probability](https://github.com/akuhara/RF_INV/wiki/Prior-Probability)
-* Likelihood
+* [Likelihood](https://github.com/akuhara/RF_INV/wiki/Likelihood)
 * Reversible-Jump Markov-Chain Monte Carlo
 * Parallel Tempering
 
