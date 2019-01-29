@@ -1,7 +1,8 @@
 # Model Parameters
 
-* Number of layer interfaces
-* Depth of each layer interface
+The program carries out MCMC sampling to evaluate the posterior probability distribution regarding the following parameters: 
+* Number of layer interfaces (_k_)
+* Depth of each layer interface (_z_i_)
 * S-wave velocity anomaly of each layer interface (relative to a reference velocity model)
 * P-wave velocity anomaly of each layer interface (relative to a reference velocity model; optional)
 * Standard deviation of data noise
