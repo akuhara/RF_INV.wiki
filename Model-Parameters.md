@@ -1,11 +1,11 @@
 # Model Parameters
 
 The program carries out MCMC sampling to evaluate the posterior probability distribution regarding the following parameters: 
-* Number of layer interfaces (_k_)
-* Depth of each layer interface (_z_i_)
-* S-wave velocity anomaly of each layer interface (relative to a reference velocity model)
-* P-wave velocity anomaly of each layer interface (relative to a reference velocity model; optional)
-* Standard deviation of data noise
+* Number of layer interfaces (<img src="https://latex.codecogs.com/gif.latex?k" title="k" />)
+* Depth of each layer interface (<img src="https://latex.codecogs.com/gif.latex?z_i,&space;i=1&space;\cdots&space;k" title="z_i, i=1 \cdots k" />)
+* S-wave velocity anomaly of each layer interface (relative to a reference velocity model; <img src="https://latex.codecogs.com/gif.latex?dV_S_i,&space;i=1&space;\cdots&space;k&plus;1" title="dV_S_i, i=1 \cdots k+1" />)
+* P-wave velocity anomaly of each layer interface (relative to a reference velocity model; optional; <img src="https://latex.codecogs.com/gif.latex?dV_P_i,&space;i=1&space;\cdots&space;k&plus;1" title="dV_P_i, i=1 \cdots k+1" />)
+* Standard deviation of data noise (<img src="https://latex.codecogs.com/gif.latex?\sigma_j,&space;j=1\cdots&space;m" title="\sigma_j, j=1\cdots m" />)
 
 ___NOTE___
 * Properties of the ocean layer are fixed during the inversion (Vp: 1.5 km/s, Vs: NaN, rho: 1.5 g/cm^3, thickness: given).
