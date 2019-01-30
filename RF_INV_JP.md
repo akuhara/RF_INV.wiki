@@ -9,13 +9,13 @@
 * [Model Parameters](https://github.com/akuhara/RF_INV/wiki/Model-Parameters)
 * [Forward Computation](https://github.com/akuhara/RF_INV/wiki/Forward-Computation)
 * [Prior Probability](https://github.com/akuhara/RF_INV/wiki/Prior-Probability)
-* Likelihood
+* [Likelihood](https://github.com/akuhara/RF_INV/wiki/Likelihood)
 * Reversible-Jump Markov-Chain Monte Carlo
 * Parallel Tempering
 
 ## 使用方法
 * [Input Files](https://github.com/akuhara/RF_INV/wiki/Input-Files)
-* Execute Program
+* [Execute Program](https://github.com/akuhara/RF_INV/wiki/Execute-Program)
 * [Output Files](https://github.com/akuhara/RF_INV/wiki/Output-Files)
 * Utility Programs
 
