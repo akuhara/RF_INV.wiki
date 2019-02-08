@@ -45,13 +45,18 @@ Out
 8.0
 4.0
 1.0
+# Incident phase type (P: 1, S: -1)
+#                     (* Need to repeat as many time as the number of input waveforms)
+1
+1
+1
 # Sample number used in FFT (higher number takes longer time for forward computation, 
 #                            but may offer better resolution in the frequency domain)
 2048
 # Observed RF file (* Need to repeat as many time as the number of input waveforms)
 #    Note: Observed RF file must be SAC format. 
 #          A header 'delta' is required to be common for all input waveforms. 
-KMB06_120_150_a8.0_MC3.sac 
+'KMB06_120_150_a8.0_MC3.sac' 
 # Start/End time
 #    Note: Direct P is assumed to arrive at t=0  
 -1.0 10.0
@@ -63,7 +68,7 @@ KMB06_120_150_a8.0_MC3.sac
 # Reference velocity file
 #    Format: z(km)  Vp(km/s)  Vs(km/s)
 #    Note: Need evenly spaced grids in depth
-KMB06.vel.formatted
+'KMB06.vel.formatted'
 #
 #---------------------------------------------------------
 # Inversion mode
@@ -82,6 +87,10 @@ KMB06.vel.formatted
 -1.5 1.5
 # Min./Max. of dVp (km/s)
 -2. 2.0
+# Standard deviation for dVs prior
+0.2
+# Standard deviation for dVp Prior
+1.0 
 # Min./Max. of noise sigma
 0.005 0.08
 #
