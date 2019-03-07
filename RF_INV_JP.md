@@ -9,7 +9,7 @@
 * [Forward Computation](https://github.com/akuhara/RF_INV/wiki/Forward-Computation)
 * [Prior Probability](https://github.com/akuhara/RF_INV/wiki/Prior-Probability)
 * [Likelihood](https://github.com/akuhara/RF_INV/wiki/Likelihood)
-* Reversible-Jump Markov-Chain Monte Carlo
+* [Reversible-Jump Markov-Chain Monte Carlo](https://github.com/akuhara/RF_INV/wiki/Reversible-Jump-Markov-Chain-Monte-Carlo)
 * Parallel Tempering
 
 ## 使用方法
