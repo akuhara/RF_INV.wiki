@@ -8,7 +8,8 @@ For the likelihood, we mostly follow the approach of [Bodin et al. (2012)](https
    
 * Noise covariance matrix with r^2 decay
 
-    <img src="https://latex.codecogs.com/gif.latex?C^j_{ik}=\sigma_j&space;r_j^{|i-k|^2}" title="C^j_{ik}=\sigma_j r_j^{|i-k|^2}" />
+    ![likelihood2](https://user-images.githubusercontent.com/31914302/53930857-46695d00-40d6-11e9-9861-4488773625b9.gif)
+
 
     * _σ_j_ is treated as a model parameter
     * _r_j_ is automatically determined from Gaussian low-pass filter using <img src="https://latex.codecogs.com/gif.latex?r_j=\exp(-a_j^2\Delta&space;t^2)" title="r_j=\exp(-a_j^2\Delta t^2)" />
