@@ -15,7 +15,7 @@ No deconvolution is carried out for this mode. Synthetic radial component seismo
 ## Filtering
 A Gaussian low-pass filter is applied to the deconvolved seismograms: 
 
-<img src="https://latex.codecogs.com/gif.latex?G(\omega)=exp(-\frac{\omega^2}{4a^2})" title="G(\omega)=exp(-\frac{\omega^2}{4a^2}),"/>
+![codecogseqn](https://user-images.githubusercontent.com/31914302/53931636-677f7d00-40d9-11e9-8325-de8240db9c02.gif)
 
 where _a_ is a tuning parameter.
 
