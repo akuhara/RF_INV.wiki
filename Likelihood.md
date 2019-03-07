@@ -14,6 +14,6 @@ where the superscript _j_ is an index for traces.
 
 
     * _σ_j_ is treated as a model parameter
-    * _r_j_ is automatically determined in accordance with the choice of low-pass filter.
+    * _r_j_ is automatically determined by choice of low-pass filter.
     * The inverse of _C_ is calculated using singular value decomposition.
-    * Computing the determinant of _C_ is not necessary becuase it is canceled out durin MCMC.  
+    * Computing the determinant of _C_ is not necessary because it is canceled out in the case of MCMC.  
