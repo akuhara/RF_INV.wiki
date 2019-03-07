@@ -57,6 +57,8 @@ Out
 #    Note: Observed RF file must be SAC format. 
 #          A header 'delta' is required to be common for all input waveforms. 
 'KMB06_120_150_a8.0_MC3.sac' 
+'KMB06_120_150_a4.0_MC3.sac' 
+'KMB06_120_150_a1.0_MC3.sac' 
 # Start/End time
 #    Note: Direct P is assumed to arrive at t=0  
 -1.0 10.0
