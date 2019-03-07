@@ -1,7 +1,11 @@
 # Input files
 
 ## Parameter file (params.in)
-A parameter file, in which other input files and tuning parameters are specified, must exist in the current directory with the name 'params.in'. In the parameter file, all parameters must appear in the exact order as shown in the example below. Note that lines beginning with '#' are ignored.  
+A parameter file, in which other input files and tuning parameters are specified, must exist in the current directory with the name 'params.in'. Otherwise, users need to give a path to the parameter file (with any file name) as the first arguments in the command line:
+`mpirun -np 20 rf_inv somewhere/params.in`, for example.
+
+
+ In the parameter file, all parameters must appear in the exact order as shown in the example below. Note that lines beginning with '#' are ignored.  
 
 ### Example
 
@@ -50,7 +54,7 @@ Out
 1
 1
 1
-# Sample number used in FFT (higher number takes longer time for forward computation, 
+# Sample number used in FFT (higher number takes longer time for forward computing, 
 #                            but may offer better resolution in the frequency domain)
 2048
 # Observed RF file (* Need to repeat as many time as the number of input waveforms)
