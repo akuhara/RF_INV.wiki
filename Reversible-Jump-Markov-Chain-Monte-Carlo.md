@@ -14,4 +14,4 @@ Each of these proposal types is selected with a certain probability given in the
 To enhance the performance of MCMC sampling, one can tweak some tuning parameters through the [input parameter file](https://github.com/akuhara/RF_INV/wiki/Input-Files). These tuning parameters include iteration number, a standard deviation for proposed perturbation amount, and so on. 
 
 ### Note
-When adding a layer interface via a birth proposal, the layer velocity is randomly determined in accordance with prior probability. This treatment makes computing acceptance criteria for the proposed model much easier. See [Dosso et al. 2014](https://doi.org/10.1088/0266-5611/30/11/114018) for further information. 
+When adding a layer interface via a birth proposal, the layer velocities and depths are randomly determined with their prior probability. This treatment makes computing acceptance criteria for the proposed model much easier. See [Dosso et al. 2014](https://doi.org/10.1088/0266-5611/30/11/114018) for further information. 
