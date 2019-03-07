@@ -30,4 +30,7 @@ where _a_ is the parameter for Gaussian low-pass filter, _N_ is the number of el
 For Green's functions (_i.e._, deconv_mode = 0), the amplitude of direct P arrival is measured from the forward-computed synthetic vertical component record. We use this measured amplitude as a normalization factor.  
 
 
+## S receiver function
+When computing S waves, resultant seismograms are reversed regarding time and multiplied by -1, following the convention for S receiver functions. 
+
   
