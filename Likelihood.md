@@ -3,17 +3,17 @@
 For the likelihood, we mostly follow the approach of [Bodin et al. (2012)](https://doi.org/10.1029/2011JB008560). Summary of the definition is as follows:
 
 
-* Likelihood as multivariate Gaussian distribution
+* Likelihood is defined by multivariate Gaussian distribution
 ![likelihood](https://user-images.githubusercontent.com/31914302/53930614-4583fb80-40d5-11e9-9896-d59f20891cc5.gif),
  
-where the superscript j is an index for traces. 
+where the superscript _j_ is an index for traces. 
    
-* Noise covariance matrix with r^2 decay
+* We use noise covariance matrix with _r^2_ decay
 
     ![likelihood2](https://user-images.githubusercontent.com/31914302/53930857-46695d00-40d6-11e9-9861-4488773625b9.gif)
 
 
     * _σ_j_ is treated as a model parameter
-    * _r_j_ is automatically determined from Gaussian low-pass filter using <img src="https://latex.codecogs.com/gif.latex?r_j=\exp(-a_j^2\Delta&space;t^2)" title="r_j=\exp(-a_j^2\Delta t^2)" />
-    * The inverse of C is calculated using singular value decomposition.
-    * Computing the determinant of C is not necessary becuase it is canceled out.  
+    * _r_j_ is automatically determined in accordance with the choice of low-pass filter.
+    * The inverse of _C_ is calculated using singular value decomposition.
+    * Computing the determinant of _C_ is not necessary becuase it is canceled out durin MCMC.  
