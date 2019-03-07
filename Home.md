@@ -5,7 +5,6 @@
 * [Compile](https://github.com/akuhara/RF_INV/wiki/Compile)
 
 ## Theory
-* Introduction
 * [Model Parameters](https://github.com/akuhara/RF_INV/wiki/Model-Parameters)
 * [Forward Computation](https://github.com/akuhara/RF_INV/wiki/Forward-Computation)
 * [Prior Probability](https://github.com/akuhara/RF_INV/wiki/Prior-Probability)
@@ -17,5 +16,4 @@
 * [Input Files](https://github.com/akuhara/RF_INV/wiki/Input-Files)
 * [Execute Program](https://github.com/akuhara/RF_INV/wiki/Execute-Program)
 * [Output Files](https://github.com/akuhara/RF_INV/wiki/Output-Files)
-* Utility Programs
 
