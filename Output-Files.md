@@ -36,9 +36,9 @@ The marginal posterior probability distribution of P-wave velocity profile.
 The marginal posterior probability distribution of noise standard deviation.
 
 ### Format
-|1st column| 2nd column|
-|:--:|:--:|
-|Standard deviation|Probability|
+|1st column| 2nd column|3rd column|
+|:--:|:--:|:--:|
+|Standard deviation|Probability|Trace ID|
 
 ## syn_trace.ppd
 The marginal posterior probability distribution of synthetic waveforms
