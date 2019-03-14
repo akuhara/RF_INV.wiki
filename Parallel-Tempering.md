@@ -4,3 +4,13 @@ Parallel tempering is a technique offering more efficient MCMC sampling. Multipl
 
 ### Note
 * the Total number of MCMC chains run by this program is _**N_proc**_ * _**N_chains**_. Among them, _**N_proc**_ * _**N_cool**_ chains have a unit (lowest) temperature. 
+
+
+## Related parameters
+For the following notations, please refer to [Input files](https://github.com/akuhara/RF_INV/wiki/Input-Files).
+* _**N_chains**_
+* _**N_cool**_
+* _**T_high**_
+
+For the following notation, please refer to [Input files](https://github.com/akuhara/RF_INV/wiki/Input-Files).
+* _**N_proc**_
