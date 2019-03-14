@@ -12,4 +12,14 @@ This program carries out MCMC sampling to evaluate the posterior probability dis
 * Density of each layer is calculated from P-wave velocity using the empirical relationship by [Brocher (2005)](
 https://doi.org/10.1785/0120050077): 
     * <img src="https://latex.codecogs.com/gif.latex?\rho=1.6612*V_p&space;-0.4721*V_p^2&space;&plus;&space;0.0671*V_p^3&space;-&space;0.0043*V_p^4&space;&plus;&space;0.000106*V_p^5" title="\rho=1.6612*V_p -0.4721*V_p^2 + 0.0671*V_p^3 - 0.0043*V_p^4 + 0.000106*V_p^5">
+
+## Related parameters
+For the following notations, please refer to [Input files](https://github.com/akuhara/RF_INV/wiki/Input-Files).
+* _**k_min**_, _**k_max**_ 
+* _**z_min**_, _**z_max**_ 
+* _**dVs_min**_, _**dVs_max**_ 
+* _**dVp_min**_, _**dVp_max**_ 
+* _**sig_min**_, _**sig_max**_
+* _**Sta_dep**_ 
+* _**Vp_mode**_
  
