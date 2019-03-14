@@ -25,7 +25,7 @@ The synthetic receiver functions are normalized such that the amplitude of the d
 ![codecogseqn 1](https://user-images.githubusercontent.com/31914302/53931749-d4931280-40d9-11e9-823f-2e84def856f7.gif)
 ,
 
-where _a_ is the parameter for Gaussian low-pass filter, _N_ is the number of elements in the time series, and [codecogseqn 2](https://user-images.githubusercontent.com/31914302/53931800-1a4fdb00-40da-11e9-837e-d0d47b674d53.gif) is the sampling interval. 
+where _a_ is the parameter for Gaussian low-pass filter, _N_ is the number of elements in the time series, and ![codecogseqn 2](https://user-images.githubusercontent.com/31914302/53931800-1a4fdb00-40da-11e9-837e-d0d47b674d53.gif) is the sampling interval. 
 
 For Green's functions (_i.e._, _**deconv_mode**_ = 0), the amplitude of direct P arrival is measured from the forward-computed synthetic vertical component record. We use this measured amplitude as a normalization factor.  
 
