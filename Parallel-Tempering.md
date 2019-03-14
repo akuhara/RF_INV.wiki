@@ -1,0 +1,3 @@
+# Parallel Tempering
+
+Parallel tempering is a technique offering more efficient MCMC sampling. Multiple MCMC samplings are performed in parallel, with each MCMC chain tempered by different temperatures. The temperatures control performance of exploration in multidimensional space in the same manner as a popular simulated annealing method (_i.e._, The higher temperature is, the higher exploration ability). A nice review of the parallel tempering technique is given by [Sambridge (2014)](https://doi.org/10.1093/gji/ggt342).
