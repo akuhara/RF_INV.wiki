@@ -190,5 +190,5 @@ Free-format ASCII file for a reference velocity model.
 |Depth of layer top|P wave velocity (km/s)|S wave velocity|
 
 #### Note
-The depth increment must be equal. 
+The depth increment must be constant. 
 
