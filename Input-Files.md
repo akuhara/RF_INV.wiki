@@ -7,7 +7,7 @@ A parameter file, in which other input files and tuning parameters are specified
 
  In the parameter file, all parameters must appear in the exact order as shown in the example below. Note that lines beginning with '#' are ignored.  
 
-## Format
+### Format
 |Line #| Notation | Description |
 |:-:|:-:|:-:|
 |1 | **_Dir_**      | Directory name where outputs are placed        |
@@ -178,3 +178,17 @@ A parameter file, in which other input files and tuning parameters are specified
 # Min./Max. Vs to be displayed
 0.001 5.0
 ```
+
+## Velocity file
+
+Free-format ASCII file for a reference velocity model. 
+
+### Format
+
+|1st Column| 2nd Column | 3rd Column|
+|:-:|:-:|:-:| 
+|Depth of layer top|P wave velocity (km/s)|S wave velocity|
+
+#### Note
+The depth increment must be equal. 
+
