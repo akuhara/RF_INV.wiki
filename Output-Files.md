@@ -39,3 +39,11 @@ The marginal posterior probability distribution of noise standard deviation.
 |1st column| 2nd column|
 |:--:|:--:|
 |Standard deviation|Probability|
+
+## syn_trace.ppd
+The marginal posterior probability distribution of synthetic waveforms
+
+### Format
+|1st column| 2nd column| 3rd column|4th column|
+|:--:|:--:|:--:|:--:|
+|Time (s) | Amplitude | Probability| Trace ID|
