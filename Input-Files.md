@@ -29,8 +29,30 @@ A parameter file, in which other input files and tuning parameters are specified
 |13+4*_**N_trc**_| _**Sta_dep**_ | Station depth below the sea surface (km)|
 |14+4*_**N_trc**_| _**Vel_file**_ | File names for reference velocities|
 |15+4*_**N_trc**_| _**Vp_mode**_ | Treatment of P wave velocity (0: Fixed at reference model, 1: Solved as unknown)|
-|16+4*_**N_trc**_| _**k_min**_, _**k_max**_ | Treatment of P wave velocity (0: Fixed at reference model, 1: Solved as unknown)|
- 
+|16+4*_**N_trc**_| _**k_min**_, _**k_max**_ |Minimum and maximum numbers of layter interfaces |
+|17+4*_**N_trc**_| _**z_min**_, _**z_max**_ |Minimum and maximum of interface depths |
+|18+4*_**N_trc**_| _**dVs_min**_, _**dVs_max**_ |Minimum and maximum of S-wave velocity perturbation (km/s) |
+|19+4*_**N_trc**_| _**dVp_min**_, _**dVp_max**_ |Minimum and maximum of P-wave velocity perturbation (km/s) (Not used when _**Vp_mode**_=0)|
+|20+4*_**N_trc**_| _**sig_dVs_prior**_ | Standard deviation of prior probability of S wave velocity perturbation (km/s)|
+|21+4*_**N_trc**_| _**sig_dVp_prior**_ | Standard deviation of prior probability of P wave velocity perturbation (km/s) (Not used when _**Vp_mode**_=0)|
+|22+4*_**N_trc**_| _**sig_min**_, _**sig_max**_ |Minimum and maximum of noise standard deviation|
+|23+4*_**N_trc**_| _**del_z**_ | Standard deviation for changing interface depth (km)|
+|24+4*_**N_trc**_| _**del_dVs**_ | Standard deviation for changing S wave velocity perturbation (km/s) |
+|25+4*_**N_trc**_| _**del_dVp**_ | Standard deviation for changing P wave velocity perturbation (km/s) |
+|26+4*_**N_trc**_| _**del_sig**_ | Standard deviation for changing standard devation of noise |
+|27+4*_**N_trc**_| _**N_bin_z**_ | Number of bins in terms of depths |
+|28+4*_**N_trc**_| _**N_bin_dVs**_ | Number of bins in terms of S wave velocity perturbation |
+|29+4*_**N_trc**_| _**N_bin_dVp**_ | Number of bins in terms of P wave velocity perturbation |
+|30+4*_**N_trc**_| _**N_bin_sig**_ | Number of bins in terms of noise standard deviation |
+|31+4*_**N_trc**_| _**amp_min**_, _**amp_max**_ | Minimum maximum amplitudes to be saved |
+|32+4*_**N_trc**_| _**Vp_min**_, _**Vp_max**_ | Minimum maximum P wave velocity to be saved (km/s)|
+|33+4*_**N_trc**_| _**Vs_min**_, _**Vs_max**_ | Minimum maximum S wave velocity to be saved (km/s)|
+
+
+
+
+
+
 ### Example
 
 ```
