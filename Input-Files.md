@@ -25,7 +25,7 @@ A parameter file, in which other input files and tuning parameters are specified
 |10+3*_**N_trc**_ | **_N_fft_** | Number of elements in time series used for forward computing|
 |10+3*_**N_trc**_+(1, ..., _**N_trc**_) | **_Obs_file_** | SAC format file names for input waveforms|
 |11+4*_**N_trc**_| _**T_start**_, _**T_end**_ | Start and end times of time window to be analyzed|
-|12+4*_**N_trc**_| _**deconv_mode**_ | Forward computation mode (0: w/o deconvolution, 1: w/ deconvolution) |
+|12+4*_**N_trc**_| _**deconv_mode**_ | Deconvoluition mode (0: w/o deconvolution, 1: w/ deconvolution) |
 |13+4*_**N_trc**_| _**Sta_dep**_ | Station depth below the sea surface (km)|
 |14+4*_**N_trc**_| _**Vel_file**_ | File names for reference velocities|
 |15+4*_**N_trc**_| _**Vp_mode**_ | Treatment of P wave velocity (0: Fixed at reference model, 1: Solved as unknown)|
