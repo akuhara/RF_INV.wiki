@@ -1,12 +1,11 @@
 # Prior Probability
-We set prior probability of each model parameter like the following table. 
+We set prior probability of each model parameter as follows.
  
 | Model parameter | Distribution type | Tuning parameter |
 |:-:|:-:|:-:|
-| # of layer interfaces | Truncated uniform | k_min, k_max |
-| Interface depth | Truncated uniform | z_min, z_max |
-| S wave velocity perturbation | Gaussian | sigma_dvs_prior |
-| P wave velocity perturbation | Gaussian | sigma_dvp_prior |
-| Data noise standard deviation | Truncated Uniform | sigma_min, sigma_max |
+| # of layer interfaces | Truncated uniform | _**k_min**_, _**k_max**_ |
+| Interface depth | Truncated uniform | _**z_min**_, _**z_max**_ |
+| S wave velocity perturbation | Gaussian | _**sig_dVs_prior**_ |
+| P wave velocity perturbation | Gaussian | _**sigma_dVp_prior**_ |
+| Data noise standard deviation | Truncated Uniform | _**sig_min**_, _**sig_max**_ |
 
-All tuning parameters listed above are to be given in the input parameter file.
