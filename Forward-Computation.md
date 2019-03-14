@@ -39,4 +39,3 @@ For the following notations, please refer to [Input files](https://github.com/ak
 * _**N_fft**_ 
 * _**A_gauss**_
 * _**deconv_mode**_
-* 
