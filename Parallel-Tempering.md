@@ -7,10 +7,10 @@ Parallel tempering is a technique offering more efficient MCMC sampling. Multipl
 
 
 ## Related parameters
-For the following notations, please refer to [Input files](https://github.com/akuhara/RF_INV/wiki/Input-Files).
+For the following notation, please refer to [Input files](https://github.com/akuhara/RF_INV/wiki/Input-Files).
 * _**N_chains**_
 * _**N_cool**_
 * _**T_high**_
 
-For the following notation, please refer to [Input files](https://github.com/akuhara/RF_INV/wiki/Input-Files).
+For the following notation, please refer to [Execute program](https://github.com/akuhara/RF_INV/wiki/Execute-Program).
 * _**N_proc**_
