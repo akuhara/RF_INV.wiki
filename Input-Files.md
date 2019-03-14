@@ -7,13 +7,37 @@ A parameter file, in which other input files and tuning parameters are specified
 
  In the parameter file, all parameters must appear in the exact order as shown in the example below. Note that lines beginning with '#' are ignored.  
 
+## Format
+|Line #| Notation | Description |
+|:-:|:-:|:-:|
+|1 | **_Dir_**      | Directory name where outputs are placed        |
+|2 | **_N_burn_**   | Number of MCMC steps in burn-in period         |
+|3 | **_N_iter_**   | Number of total MCMC steps                     |
+|4 | **_N_skip_**   | MCMC sampling interval (sample/step)           |
+|5 | **_N_chains_** | Number of MCMC chains per process              |
+|6 | **_N_cool_**   | Number of non-tempered MCMC chains per process | 
+|7 | **_T_high_**   | Maximum temperature used in parallel tempering |
+|8 | **_I_seed_**   | Seed number to generate random numbers         |
+|9 | **_N_trc_**    | Number of input waveforms                      |
+|9+(1, ..., _**N_trc**_) | **_Rayp_**     | Ray parameters (s/km)|
+|9+_**N_trc**_+(1, ..., _**N_trc**_) | **_A_gauss_** | Parameters for Gaussian low-pass filter|
+|9+2*_**N_trc**_+(1, ..., _**N_trc**_) | **_I_pha_** | Incident phase type (P: 1, S: -1)|
+|10+3*_**N_trc**_ | **_N_fft_** | Number of elements in time series used for forward computing|
+|10+3*_**N_trc**_+(1, ..., _**N_trc**_) | **_Obs_file_** | SAC format file names for input waveforms|
+|11+4*_**N_trc**_| _**T_start**_, _**T_end**_ | Start and end times of time window to be analyzed|
+|12+4*_**N_trc**_| _**Fwd_mode**_ | Forward computation mode (0: w/o deconvolution, 1: w/ deconvolution) |
+|13+4*_**N_trc**_| _**Sta_dep**_ | Station depth below the sea surface (km)|
+|14+4*_**N_trc**_| _**Vel_file**_ | File names for reference velocities|
+|15+4*_**N_trc**_| _**Vp_mode**_ | Treatment of P wave velocity (0: Fixed at reference model, 1: Solved as unknown)|
+|16+4*_**N_trc**_| _**k_min**_, _**k_max**_ | Treatment of P wave velocity (0: Fixed at reference model, 1: Solved as unknown)|
+ 
 ### Example
 
 ```
 # Example of a parameter file for RF_INV (params.in)
 #
 # Output directory (must exist)
-Out
+'Out'
 #
 #---------------------------------------------------------
 # Iteration
