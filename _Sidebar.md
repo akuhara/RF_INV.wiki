@@ -1,10 +1,10 @@
-# Home
+# RF_INV: A Fortran Program for Trans-Dimensional Inversion of Receiver Functions
 
 [Go back to Home](https://github.com/akuhara/RF_INV/wiki)
 
 [ホームへ戻る](https://github.com/akuhara/RF_INV/wiki/RF_INV_JP)
 
-# RF_INV: A Fortran Program for Trans-Dimensional Inversion of Receiver Functions
+
 ## Before Use
 * [Terms of Use](https://github.com/akuhara/RF_INV/wiki/Terms-of-Use)
 * [Requirement](https://github.com/akuhara/RF_INV/wiki/Requirement)
