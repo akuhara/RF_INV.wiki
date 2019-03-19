@@ -47,3 +47,8 @@ The marginal posterior probability distribution of synthetic waveforms
 |1st column| 2nd column| 3rd column|4th column|
 |:--:|:--:|:--:|:--:|
 |Time (s) | Amplitude | Probability| Trace ID|
+
+## Likelihood
+|1st column| 2nd column|
+|:--:|:--:|
+|# of iteration | Averaged tempearature of all non-tempered chains|
