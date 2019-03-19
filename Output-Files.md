@@ -49,6 +49,9 @@ The marginal posterior probability distribution of synthetic waveforms
 |Time (s) | Amplitude | Probability| Trace ID|
 
 ## Likelihood
+A transition of likelihood during inversion.
+
+### Format
 |1st column| 2nd column|
 |:--:|:--:|
-|# of iteration | Averaged tempearature of all non-tempered chains|
+|# of iteration | Averaged log-likelihood of all non-tempered chains|
