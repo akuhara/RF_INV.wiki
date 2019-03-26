@@ -32,6 +32,22 @@ The marginal posterior probability distribution of P-wave velocity profile.
 |:--:|:--:|:--:|
 |Vp (km/s)|Depth (km)|Probability|
 
+## vs_z.mean
+Mean S-wave velocity model.
+
+### Format 
+|1st column| 2nd column|
+|:--:|:--:|
+|Vs (km/s)|Depth (km)|
+
+## vp_z.mean
+Mean P-wave velocity model.
+
+### Format 
+|1st column| 2nd column|
+|:--:|:--:|
+|Vp (km/s)|Depth (km)|
+
 ## sigma.ppd
 The marginal posterior probability distribution of noise standard deviation.
 
