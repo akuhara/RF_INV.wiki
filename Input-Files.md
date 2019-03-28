@@ -33,20 +33,21 @@ A parameter file, in which other input files and tuning parameters are specified
 |17+4*_**N_trc**_| _**z_min**_, _**z_max**_ |Minimum and maximum of interface depths |
 |18+4*_**N_trc**_| _**dVs_min**_, _**dVs_max**_ |Minimum and maximum of S-wave velocity perturbation (km/s) |
 |19+4*_**N_trc**_| _**dVp_min**_, _**dVp_max**_ |Minimum and maximum of P-wave velocity perturbation (km/s) (Not used when _**Vp_mode**_=0)|
-|20+4*_**N_trc**_| _**sig_dVs_prior**_ | Standard deviation of prior probability of S wave velocity perturbation (km/s)|
-|21+4*_**N_trc**_| _**sig_dVp_prior**_ | Standard deviation of prior probability of P wave velocity perturbation (km/s) (Not used when _**Vp_mode**_=0)|
-|22+4*_**N_trc**_| _**sig_min**_, _**sig_max**_ |Minimum and maximum of noise standard deviation|
-|23+4*_**N_trc**_| _**del_z**_ | Standard deviation for changing interface depth (km)|
-|24+4*_**N_trc**_| _**del_dVs**_ | Standard deviation for changing S wave velocity perturbation (km/s) |
-|25+4*_**N_trc**_| _**del_dVp**_ | Standard deviation for changing P wave velocity perturbation (km/s) |
-|26+4*_**N_trc**_| _**del_sig**_ | Standard deviation for changing standard devation of noise |
-|27+4*_**N_trc**_| _**N_bin_z**_ | Number of bins in terms of depths |
-|28+4*_**N_trc**_| _**N_bin_dVs**_ | Number of bins in terms of S wave velocity perturbation |
-|29+4*_**N_trc**_| _**N_bin_dVp**_ | Number of bins in terms of P wave velocity perturbation |
-|30+4*_**N_trc**_| _**N_bin_sig**_ | Number of bins in terms of noise standard deviation |
-|31+4*_**N_trc**_| _**amp_min**_, _**amp_max**_ | Minimum maximum amplitudes to be saved |
-|32+4*_**N_trc**_| _**Vp_min**_, _**Vp_max**_ | Minimum maximum P wave velocity to be saved (km/s)|
-|33+4*_**N_trc**_| _**Vs_min**_, _**Vs_max**_ | Minimum maximum S wave velocity to be saved (km/s)|
+|20+4*_**N_trc**_| _**prior_mode**_| Form of prior distribution for velocity perturbations (1: Laplacian, 2: Gaussian) |  
+|21+4*_**N_trc**_| _**sig_dVs_prior**_ | Standard deviation of prior probability of S wave velocity perturbation (km/s)|
+|22+4*_**N_trc**_| _**sig_dVp_prior**_ | Standard deviation of prior probability of P wave velocity perturbation (km/s) (Not used when _**Vp_mode**_=0)|
+|23+4*_**N_trc**_| _**sig_min**_, _**sig_max**_ |Minimum and maximum of noise standard deviation|
+|24+4*_**N_trc**_| _**del_z**_ | Standard deviation for changing interface depth (km)|
+|25+4*_**N_trc**_| _**del_dVs**_ | Standard deviation for changing S wave velocity perturbation (km/s) |
+|26+4*_**N_trc**_| _**del_dVp**_ | Standard deviation for changing P wave velocity perturbation (km/s) |
+|27+4*_**N_trc**_| _**del_sig**_ | Standard deviation for changing standard devation of noise |
+|28+4*_**N_trc**_| _**N_bin_z**_ | Number of bins in terms of depths |
+|29+4*_**N_trc**_| _**N_bin_dVs**_ | Number of bins in terms of S wave velocity perturbation |
+|30+4*_**N_trc**_| _**N_bin_dVp**_ | Number of bins in terms of P wave velocity perturbation |
+|31+4*_**N_trc**_| _**N_bin_sig**_ | Number of bins in terms of noise standard deviation |
+|32+4*_**N_trc**_| _**amp_min**_, _**amp_max**_ | Minimum maximum amplitudes to be saved |
+|33+4*_**N_trc**_| _**Vp_min**_, _**Vp_max**_ | Minimum maximum P wave velocity to be saved (km/s)|
+|34+4*_**N_trc**_| _**Vs_min**_, _**Vs_max**_ | Minimum maximum S wave velocity to be saved (km/s)|
 
 
 
