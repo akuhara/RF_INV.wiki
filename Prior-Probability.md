@@ -13,6 +13,7 @@ We set prior probability of each model parameter as follows.
 For the following notations, please refer to [Input files](https://github.com/akuhara/RF_INV/wiki/Input-Files).
 * _**k_min**_, _**k_max**_ 
 * _**z_min**_, _**z_max**_
+* _**prior_mode**_
 * _**sig_dVs_prior**_
 * _**sigma_dVp_prior**_
 * _**sig_min**_, _**sig_max**_
