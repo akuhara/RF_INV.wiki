@@ -140,6 +140,7 @@ A parameter file, in which other input files and tuning parameters are specified
 -1.5 1.5
 # Min./Max. of dVp (km/s)
 -2. 2.0
+# Form of prior probability distribution for velocity perturbations (1: Laplacian, 2: Gaussian) 
 # Standard deviation for dVs prior
 0.2
 # Standard deviation for dVp Prior
