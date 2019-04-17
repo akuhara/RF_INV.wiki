@@ -136,6 +136,8 @@ A parameter file, in which other input files and tuning parameters are specified
 1 31
 # Min./Max. of interface depth (km; below sea surface)
 2.499 20.0
+# Minimum thickness of layer (km)
+0.05
 # Min./Max. of dVs (km/s)
 -1.5 1.5
 # Min./Max. of dVp (km/s)
