@@ -7,3 +7,8 @@ Some python modules are required.
 * matplotlib.pyplot
 * Numpy
 * Pandas 
+
+### Usage
+`python plot.py [parameter file]`
+* The argument, `parameter file`, is exactly the same as the input file for RF_INV. All necessary information for plotting is automatically retrieved from this file.
+* This program must be called from the directory which you ran the inversion.  
