@@ -201,3 +201,12 @@ Free-format ASCII file for a reference velocity model.
 #### Note
 The depth increment must be constant. 
 
+## Waveform file
+
+SAC format file that contains input waveform data.
+
+### Format
+
+* SAC format
+* 
+
