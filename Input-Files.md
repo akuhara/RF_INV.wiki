@@ -45,10 +45,12 @@ A parameter file, in which other input files and tuning parameters are specified
 |28+5*_**N_trc**_| _**N_bin_z**_ | Number of bins in terms of depths |
 |29+5*_**N_trc**_| _**N_bin_dVs**_ | Number of bins in terms of S wave velocity perturbation |
 |30+5*_**N_trc**_| _**N_bin_dVp**_ | Number of bins in terms of P wave velocity perturbation |
-|31+5*_**N_trc**_| _**N_bin_sig**_ | Number of bins in terms of noise standard deviation |
-|32+5*_**N_trc**_| _**amp_min**_, _**amp_max**_ | Minimum maximum amplitudes to be saved |
-|33+5*_**N_trc**_| _**Vp_min**_, _**Vp_max**_ | Minimum maximum P wave velocity to be saved (km/s)|
-|34+5*_**N_trc**_| _**Vs_min**_, _**Vs_max**_ | Minimum maximum S wave velocity to be saved (km/s)|
+|31+5*_**N_trc**_|_**N_bin_vpvs**_ | Number of bins in terms of Vp/Vs ratio |
+|32+5*_**N_trc**_| _**N_bin_sig**_ | Number of bins in terms of noise standard deviation |
+|33+5*_**N_trc**_| _**amp_min**_, _**amp_max**_ | Minimum maximum amplitudes to be saved |
+|34+5*_**N_trc**_| _**Vp_min**_, _**Vp_max**_ | Minimum maximum P wave velocity to be saved (km/s)|
+|35+5*_**N_trc**_| _**Vs_min**_, _**Vs_max**_ | Minimum maximum S wave velocity to be saved (km/s)|
+|36+5*_**N_trc**_|_**VpVs_min**_, _**VpVs_min**_ | Minimum maximum Vp/Vs ratio to be saved |
 
 
 
