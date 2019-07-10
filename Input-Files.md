@@ -208,5 +208,8 @@ SAC format file that contains input waveform data.
 ### Format
 
 * SAC format
-* 
+    * only the following header values are used.
+        * delta
+        * b
+        * npts
 
