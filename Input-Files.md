@@ -172,6 +172,8 @@ A parameter file, in which other input files and tuning parameters are specified
 50
 # Number of bins for Vp
 50
+# Number of bins for Vp/Vs
+100
 # Number of bins for noise sigma
 50
 # Number of bins for amplitudes
@@ -182,6 +184,8 @@ A parameter file, in which other input files and tuning parameters are specified
 0.1 8.6
 # Min./Max. Vs to be displayed
 0.001 5.0
+# Min. / Max. Vp/Vs to be displayed
+0.0 10.0
 ```
 
 ## Velocity file
