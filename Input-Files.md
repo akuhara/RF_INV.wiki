@@ -32,25 +32,23 @@ A parameter file, in which other input files and tuning parameters are specified
 |16+4*_**N_trc**_| _**k_min**_, _**k_max**_ |Minimum and maximum numbers of layter interfaces |
 |17+4*_**N_trc**_| _**z_min**_, _**z_max**_ |Minimum and maximum of interface depths |
 |18+4*_**N_trc**_| _**h_min**_ |Minimum thickness of layer (km)|
-|19+4*_**N_trc**_| _**dVs_min**_, _**dVs_max**_ |Minimum and maximum of S-wave velocity perturbation (km/s) |
-|20+4*_**N_trc**_| _**dVp_min**_, _**dVp_max**_ |Minimum and maximum of P-wave velocity perturbation (km/s) (Not used when _**Vp_mode**_=0)|
-|21+4*_**N_trc**_| _**prior_mode**_| Form of prior distribution for velocity perturbations (1: Laplacian, 2: Gaussian) |  
-|22+4*_**N_trc**_| _**sig_dVs_prior**_ | Standard deviation of prior probability of S wave velocity perturbation (km/s)|
-|23+4*_**N_trc**_| _**sig_dVp_prior**_ | Standard deviation of prior probability of P wave velocity perturbation (km/s) (Not used when _**Vp_mode**_=0)|
-|23+4*_**N_trc**_+(1, ..., _**N_trc**_)| _**sig_min**_, _**sig_max**_ |Minimum and maximum of noise standard deviation|
-|24+5*_**N_trc**_| _**del_z**_ | Standard deviation for changing interface depth (km)|
-|25+5*_**N_trc**_| _**del_dVs**_ | Standard deviation for changing S wave velocity perturbation (km/s) |
-|26+5*_**N_trc**_| _**del_dVp**_ | Standard deviation for changing P wave velocity perturbation (km/s) |
-|27+5*_**N_trc**_| _**del_sig**_ | Standard deviation for changing standard devation of noise |
-|28+5*_**N_trc**_| _**N_bin_z**_ | Number of bins in terms of depths |
-|29+5*_**N_trc**_| _**N_bin_dVs**_ | Number of bins in terms of S wave velocity perturbation |
-|30+5*_**N_trc**_| _**N_bin_dVp**_ | Number of bins in terms of P wave velocity perturbation |
-|31+5*_**N_trc**_|_**N_bin_vpvs**_ | Number of bins in terms of Vp/Vs ratio |
-|32+5*_**N_trc**_| _**N_bin_sig**_ | Number of bins in terms of noise standard deviation |
-|33+5*_**N_trc**_| _**amp_min**_, _**amp_max**_ | Minimum maximum amplitudes to be saved |
-|34+5*_**N_trc**_| _**Vp_min**_, _**Vp_max**_ | Minimum maximum P wave velocity to be saved (km/s)|
-|35+5*_**N_trc**_| _**Vs_min**_, _**Vs_max**_ | Minimum maximum S wave velocity to be saved (km/s)|
-|36+5*_**N_trc**_|_**VpVs_min**_, _**VpVs_min**_ | Minimum maximum Vp/Vs ratio to be saved |
+|19+4*_**N_trc**_| _**prior_mode**_| Form of prior distribution for velocity perturbations (1: Laplacian, 2: Gaussian) |  
+|20+4*_**N_trc**_| _**sig_dVs_prior**_ | Standard deviation of prior probability of S wave velocity perturbation (km/s)|
+|21+4*_**N_trc**_| _**sig_dVp_prior**_ | Standard deviation of prior probability of P wave velocity perturbation (km/s) (Not used when _**Vp_mode**_=0)|
+|21+4*_**N_trc**_+(1, ..., _**N_trc**_)| _**sig_min**_, _**sig_max**_ |Minimum and maximum of noise standard deviation|
+|22+5*_**N_trc**_| _**del_z**_ | Standard deviation for changing interface depth (km)|
+|23+5*_**N_trc**_| _**del_dVs**_ | Standard deviation for changing S wave velocity perturbation (km/s) |
+|24+5*_**N_trc**_| _**del_dVp**_ | Standard deviation for changing P wave velocity perturbation (km/s) |
+|25+5*_**N_trc**_| _**del_sig**_ | Standard deviation for changing standard devation of noise |
+|26+5*_**N_trc**_| _**N_bin_z**_ | Number of bins in terms of depths |
+|27+5*_**N_trc**_| _**N_bin_dVs**_ | Number of bins in terms of S wave velocity perturbation |
+|28+5*_**N_trc**_| _**N_bin_dVp**_ | Number of bins in terms of P wave velocity perturbation |
+|29+5*_**N_trc**_|_**N_bin_vpvs**_ | Number of bins in terms of Vp/Vs ratio |
+|30+5*_**N_trc**_| _**N_bin_sig**_ | Number of bins in terms of noise standard deviation |
+|31+5*_**N_trc**_| _**amp_min**_, _**amp_max**_ | Minimum maximum amplitudes to be saved |
+|32+5*_**N_trc**_| _**Vp_min**_, _**Vp_max**_ | Minimum maximum P wave velocity to be saved (km/s)|
+|33+5*_**N_trc**_| _**Vs_min**_, _**Vs_max**_ | Minimum maximum S wave velocity to be saved (km/s)|
+|34+5*_**N_trc**_|_**VpVs_min**_, _**VpVs_min**_ | Minimum maximum Vp/Vs ratio to be saved |
 
 
 
@@ -111,7 +109,7 @@ A parameter file, in which other input files and tuning parameters are specified
 'KMB06_120_150_a8.0_MC3.sac' 
 'KMB06_120_150_a4.0_MC3.sac' 
 'KMB06_120_150_a1.0_MC3.sac' 
-# Start/End time
+# Start/End of time window to be analyzed
 #    Note: Direct P is assumed to arrive at t=0  
 -1.0 10.0
 # Forward computation mode (0: w/o deconvolution, 1: w/ deconvolution)
@@ -122,7 +120,7 @@ A parameter file, in which other input files and tuning parameters are specified
 # Reference velocity file
 #    Format: z(km)  Vp(km/s)  Vs(km/s)
 #    Note: Need evenly spaced grids in depth
-'KMB06.vel.formatted'
+'reference.mod'
 #
 #---------------------------------------------------------
 # Inversion mode
@@ -139,10 +137,6 @@ A parameter file, in which other input files and tuning parameters are specified
 2.499 20.0
 # Minimum thickness of layer (km)
 0.05
-# Min./Max. of dVs (km/s)
--1.5 1.5
-# Min./Max. of dVp (km/s)
--2. 2.0
 # Form of prior probability distribution for velocity perturbations (1: Laplacian, 2: Gaussian) 
 # Standard deviation for dVs prior
 0.2
@@ -180,6 +174,9 @@ A parameter file, in which other input files and tuning parameters are specified
 100
 # Min./Max. amplitudes to be displayed
 -0.6 0.6
+#----------------------------------------
+#
+#----------------------------------------
 # Min./Max. Vp to be displayed
 0.1 8.6
 # Min./Max. Vs to be displayed
