@@ -131,36 +131,42 @@ A parameter file, in which tuning parameters and path to the other input files a
 -1.0 10.0
 # DECONV_MODE: Forward computation mode (0: w/o deconvolution, 1: w/ deconvolution)
 1
-# <span style="color: red; ">SEA_DEP</span>: Water depth (km)
+#---------------------------------------------------------
+# Velocity model
+#---------------------------------------------------------
+# SEA_DEP: Water depth (km)
 #          Note: Seismic station is assumed to be placed on 
 #                the seafloor when SEA_DEP > 0  
 2.499
 # VEL_FILE: Input file for reference velocity model
-#           Format: z(km)  Vp(km/s)  Vs(km/s)
-#           Note: Need evenly spaced grids in depth
+#           Format: depth(km)  Vp(km/s)  Vs(km/s)
+#           Note:  Need evenly spaced for depth
 #           Note2: quotation mark is necessary
 'reference.mod'
 #
 #---------------------------------------------------------
 # Inversion mode
 #---------------------------------------------------------
-# Vp mode (0: Fixed at reference model, 1: Solved)
-0
+# VP_MODE: (0: Fixed at reference model, 1: Solved)
+1
 #
 #---------------------------------------------------------
 # Prior probability 
 #---------------------------------------------------------
-# Min./Max. # of interfaces [min., max.)
+# K_MIN K_MAX: Min. and Max. # of interfaces [min., max.)
 1 31
-# Min./Max. of interface depth (km; below sea surface)
+# Z_MIN Z_MAX: Min./Max. of interface depth (km; below the sea level)
+#              Note: You may want to set Z_MIN = SEA_DEP
 2.499 20.0
-# Minimum thickness of layer (km)
+# H_MIN: Minimum thickness of layer to be allowed (km)
 0.05
-# Form of prior probability distribution for velocity perturbations (1: Laplacian, 2: Gaussian) 
-# Standard deviation for dVs prior
-0.2
-# Standard deviation for dVp Prior
-1.0 
+# PRIOR_TYPE: Type of the prior probability distribution for 
+#             velocity perturbations (1: Laplacian, 2: Gaussian)
+2 
+# DEV_DVS: Standard deviation for dVs prior (km/s)
+0.1
+# DEV_DVP: Standard deviation for dVp Prior (km/s)
+0.2 
 # Min./Max. of noise sigma
 0.005 0.08
 #
