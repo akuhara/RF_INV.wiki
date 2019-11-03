@@ -1,8 +1,11 @@
 # Input files
 
 ## Parameter file (params.in)
-A parameter file, in which other input files and tuning parameters are specified, must exist in the current directory with the name 'params.in'. Otherwise, users need to give a path to the parameter file (with any file name) as the first arguments in the command line:
-`mpirun -np 20 rf_inv somewhere/params.in`, for example.
+A parameter file, in which tuning parameters and path to the other input files are specified, must exist in the current directory with the name 'params.in'. Otherwise, users need to give a path to the parameter file (with any file name) as the first argument in the command line:
+
+`mpirun -np 20 rf_inv path/to/the/parameter/file`,
+
+ for example.
 
 
  In the parameter file, all parameters must appear in the exact order as shown in the example below. Note that lines beginning with '#' are ignored.  
@@ -58,69 +61,84 @@ A parameter file, in which other input files and tuning parameters are specified
 
 ```
 # Example of a parameter file for RF_INV (params.in)
-#
-# Output directory (must exist)
-'Out'
+#---------------------------------------------------------
+# Output directory
+#---------------------------------------------------------
+# OUTDIR: output directory 
+          Note: quotation mark is necessary
+'./result'
 #
 #---------------------------------------------------------
 # Iteration
 #---------------------------------------------------------
-# Iteration number in burn-in period
-10000
-# Iteration number after burn-in
-50000
-# Iteration number per saving one sample
-10
-# Number of chains per processor
+# N_BURN: Iteration number during a burn-in period
+5000000
+# N_ITER: Iteration number after the burn-in period
+5000000
+# N_CORR: Interval of iterations to save sampled model
+#         Note: This is necessary to avoid artificial correlation  
+#               between sample
+200
+#
+#---------------------------------------------------------
+# Parallel tempering
+#---------------------------------------------------------
+# N_CHAINS: Number of chains per processor
 5
-# Number of non-tempered chains per processor (>= 1)
+# N_COOL: Number of non-tempered chains per processor
+#         (1 <= N_COOL <= N_CHAINS)
 1
-# Highest temperature (>= 1.0)
+# T_HIGH: The highest temperature (>= 1.0)
 50.0
-# Random number seed
+#
+#---------------------------------------------------------
+# Random number
+#---------------------------------------------------------
+# I_SEED: seed number for random number sequence
 56763298
 #
 #---------------------------------------------------------
 # Input Data
 #---------------------------------------------------------
-# Number of input waveforms
+# N_TRC: Number of input waveforms
 3
-# Ray parameter (s/km) (* Need to repeat as many time as the number of input waveforms) 
-#     Note: If ray parameters are common for all input waveforms, then forward computation occurs only once.
-#           Otherwise, the computation is repeated as many times as the number of input. 
+# RAYP(1:N_TRC): Ray parameter for each trace (s/km)  
+#                Note: You can save computation time when RAYP 
+#                      are common for all traces
 0.06
 0.06
 0.06
-# Gaussian parameter (i.e., a in G(omega) = exp(-(omega^2/(4a^2))) 
-#                    (* Need to repeat as many time as the number of input waveforms)
+# A_GAUSS(1:N_TRC): Gaussian low-pass filter parameter for each trace
+                    (i.e., a in G(omega) = exp(-(omega^2/(4a^2))) 
 8.0
 4.0
 1.0
-# Incident phase type (P: 1, S: -1)
-#                     (* Need to repeat as many time as the number of input waveforms)
+# I_PHA(1:NTRC): Incident phase type for each trace (P: 1, S: -1)
 1
 1
 1
-# Sample number used in FFT (higher number takes longer time for forward computing, 
-#                            but may offer better resolution in the frequency domain)
-2048
-# Observed RF file (* Need to repeat as many time as the number of input waveforms)
-#    Note: Observed RF file must be SAC format. 
-#          A header 'delta' is required to be common for all input waveforms. 
+# N_FFT: Sample number used in FFT
+1024
+# OBS_FILES(1:N_TRC): Input waveform files (SAC format)
+#                     Note: A header 'delta' is required to 
+#                           be common for all input waveforms.
+#                     Note2: quotation mark is necessary 
 'KMB06_120_150_a8.0_MC3.sac' 
 'KMB06_120_150_a4.0_MC3.sac' 
 'KMB06_120_150_a1.0_MC3.sac' 
-# Start/End of time window to be analyzed
-#    Note: Direct P is assumed to arrive at t=0  
+# T_START T_END: Start and end of time window to be analyzed
+#                Note: Direct P is assumed to arrive at t=0  
 -1.0 10.0
-# Forward computation mode (0: w/o deconvolution, 1: w/ deconvolution)
+# DECONV_MODE: Forward computation mode (0: w/o deconvolution, 1: w/ deconvolution)
 1
-# Station depth (km below the sea surface)
-#    Note: A station is assumed to be located on the seafloor. 
+# SEA_DEP: Water depth (km)
+#          Note: Seismic station is assumed to be placed on 
+#                the seafloor when SEA_DEP > 0  
 2.499
-# Reference velocity file
-#    Format: z(km)  Vp(km/s)  Vs(km/s)
-#    Note: Need evenly spaced grids in depth
+# VEL_FILE: Input file for reference velocity model
+#           Format: z(km)  Vp(km/s)  Vs(km/s)
+#           Note: Need evenly spaced grids in depth
+#           Note2: quotation mark is necessary
 'reference.mod'
 #
 #---------------------------------------------------------
