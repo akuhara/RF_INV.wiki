@@ -7,6 +7,7 @@ A parameter file, in which other input files and tuning parameters are specified
 
  In the parameter file, all parameters must appear in the exact order as shown in the example below. Note that lines beginning with '#' are ignored.  
 
+<!--
 ### Format
 |Line #| Notation | Description |
 |:-:|:-:|:-:|
@@ -50,7 +51,7 @@ A parameter file, in which other input files and tuning parameters are specified
 |33+5*_**N_trc**_| _**Vs_min**_, _**Vs_max**_ | Minimum maximum S wave velocity to be saved (km/s)|
 |34+5*_**N_trc**_|_**VpVs_min**_, _**VpVs_min**_ | Minimum maximum Vp/Vs ratio to be saved |
 
-
+--!>
 
 
 ### Example
