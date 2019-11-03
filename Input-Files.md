@@ -131,7 +131,7 @@ A parameter file, in which tuning parameters and path to the other input files a
 -1.0 10.0
 # DECONV_MODE: Forward computation mode (0: w/o deconvolution, 1: w/ deconvolution)
 1
-# SEA_DEP: Water depth (km)
+# <span style="color: red; ">SEA_DEP</span>: Water depth (km)
 #          Note: Seismic station is assumed to be placed on 
 #                the seafloor when SEA_DEP > 0  
 2.499
