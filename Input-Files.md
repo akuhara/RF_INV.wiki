@@ -109,7 +109,7 @@ A parameter file, in which tuning parameters and path to the other input files a
 0.06
 0.06
 # A_GAUSS(1:N_TRC): Gaussian low-pass filter parameter for each trace
-                    (i.e., a in G(omega) = exp(-(omega^2/(4a^2))) 
+#                   (i.e., a in G(omega) = exp(-(omega^2/(4a^2))) 
 8.0
 4.0
 1.0
