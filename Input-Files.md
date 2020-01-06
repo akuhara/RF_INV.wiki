@@ -120,8 +120,10 @@ A parameter file, in which tuning parameters and path to the other input files a
 0.1
 # DEV_DVP_PRIOR: Standard deviation for dVp Prior (km/s)
 0.2 
-# SIG_MIN SIG_MAX: Min./Max. of noise sigma
+# SIG_MIN(1:N_TRC) SIG_MAX(1:N_TRC): Min./Max. of noise sigma
 #                  Note: Set SIG_MIN equal to SIG_MAX if you want to fix the noise level
+0.005 0.08
+0.005 0.08
 0.005 0.08
 #
 #---------------------------------------------------------
