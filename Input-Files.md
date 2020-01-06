@@ -116,9 +116,9 @@ A parameter file, in which tuning parameters and path to the other input files a
 # PRIOR_TYPE: Type of the prior probability distribution for 
 #             velocity perturbations (1: Laplacian, 2: Gaussian)
 2 
-# DEV_DVS: Standard deviation for dVs prior (km/s)
+# DEV_DVS_PRIOR: Standard deviation for dVs prior (km/s)
 0.1
-# DEV_DVP: Standard deviation for dVp Prior (km/s)
+# DEV_DVP_PRIOR: Standard deviation for dVp Prior (km/s)
 0.2 
 # SIG_MIN SIG_MAX: Min./Max. of noise sigma
 #                  Note: Set SIG_MIN equal to SIG_MAX if you want to fix the noise level
@@ -133,7 +133,7 @@ A parameter file, in which tuning parameters and path to the other input files a
 0.02
 # STEP_SIZE_DVP: standard deviation for dVp proposal
 0.02
-# standard deviation for noise sigma proposal 
+# STEP_SIZE_SIG: standard deviation for noise sigma proposal 
 0.005
 #
 #---------------------------------------------------------
