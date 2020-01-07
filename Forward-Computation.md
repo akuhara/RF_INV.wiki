@@ -29,7 +29,7 @@ For Green's functions (_i.e._, **DECONV_MODE** = 0), the amplitude of direct P a
 
 
 ## S receiver function
-When computing S waves, resultant seismograms are reversed regarding time and multiplied by -1, following the convention for S receiver functions. 
+When computing S waves (**I_PHA** = -1), resultant seismograms are reversed regarding time and multiplied by -1, following the convention for S receiver functions. 
 
 ## Related parameters
 For the following notations, please refer to [Input files](https://github.com/akuhara/RF_INV/wiki/Input-Files).
@@ -37,3 +37,4 @@ For the following notations, please refer to [Input files](https://github.com/ak
 * **N_FFT** 
 * **A_GAUSS**
 * **DECONV_MODE**
+* **I_PHA**
