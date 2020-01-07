@@ -14,11 +14,11 @@ where the superscript _j_ is an index for traces.
 
 
     * _σ_j_ is treated as a model parameter
-    * _r_j_ is automatically determined by choice of low-pass filter.
+    * _r_j_ is automatically determined by the choice of the low-pass filter.
     * The inverse of _C_ is calculated using singular value decomposition.
     * Computing the determinant of _C_ is not necessary because it is canceled out in the case of MCMC.  
 
 ## Related parameters
 For the following notations, please refer to [Input files](https://github.com/akuhara/RF_INV/wiki/Input-Files).
-* _**N_trc**_
-* _**sig_min**_, _**sig_max**_
+* **N_TRC**
+* **SIG_MIN**, **SIG_MAX**
