@@ -20,7 +20,7 @@ The following Python modules are necessary -- can be easily installed via popula
 * It creates PNG files `plot_xx.png`, where xx is the input trace ID.
 
 ### Example
-![plot](https://github.com/akuhara/RF_INV/img/plot_real_data.png)
+![plot](https://github.com/akuhara/RF_INV/blob/master/img/plot_real_data.png)
 
 
 
