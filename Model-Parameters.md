@@ -15,11 +15,11 @@ https://doi.org/10.1785/0120050077):
 
 ## Related parameters
 For the following notations, please refer to [Input files](https://github.com/akuhara/RF_INV/wiki/Input-Files).
-* _**k_min**_, _**k_max**_ 
-* _**z_min**_, _**z_max**_ 
-* _**dVs_min**_, _**dVs_max**_ 
-* _**dVp_min**_, _**dVp_max**_ 
-* _**sig_min**_, _**sig_max**_
-* _**Sta_dep**_ 
-* _**Vp_mode**_
+* **K_MIN**, **K_MAX** 
+* **Z_MIN**, **Z_MAX**
+* **DEV_DVS_PRIOR**, **DEV_DVP_PRIOR** 
+* **VS_MIN**, **VS_MAX**, **VP_MIN**, **VP_MAX** 
+* **SIG_MIN**, **SIG_MAX**
+* **SEA_DEP** 
+* **VP_MODE**
  
