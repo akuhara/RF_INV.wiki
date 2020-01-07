@@ -17,7 +17,10 @@ The following Python modules are necessary -- can be easily installed via popula
 `python plot.py [parameter file]`
 * The argument, `parameter file`, should be exactly the same as the input file for RF_INV. All necessary information for plotting is automatically retrieved from this file.
 * This program must be called from the same directory where you call the inversion program.
-* It creates postscript files `plot_xx.ps`, where xx is the input trace ID.
+* It creates PNG files `plot_xx.png`, where xx is the input trace ID.
+
+### Example
+![plot](https://github.com/akuhara/RF_INV/wiki/img/plot_real_data.png)
 
 
 
