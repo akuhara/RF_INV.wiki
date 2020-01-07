@@ -18,7 +18,7 @@ A parameter file, in which tuning parameters and path to the other input files a
 # Output directory
 #---------------------------------------------------------
 # OUT_DIR: output directory 
-          Note: quotation mark is necessary
+#          Note: quotation mark is necessary
 './result'
 #
 #---------------------------------------------------------
