@@ -5,10 +5,10 @@ We set the prior probability of each model parameter as follows.
 |:-:|:-:|:-:|
 | # of layer interfaces | Truncated uniform | **K_MIN**, **K_MAX** |
 | Interface depth | Truncated uniform | **Z_MIN**, **Z_MAX** |
-| S wave velocity perturbation (_**prior_mode**_=1)| Laplacian | **DEV_DVS_PRIOR** |
-| P wave velocity perturbation (_**prior_mode**_=1)| Laplacian | **DEV_DVP_PRIOR** |
-| S wave velocity perturbation (_**prior_mode**_=2)| Gaussian | **DEV_DVS_PRIOR** |
-| P wave velocity perturbation (_**prior_mode**_=2)| Gaussian | **DEV_DVP_PRIOR** |
+| S wave velocity perturbation (**PRIOR_MODE**=1)| Laplacian | **DEV_DVS_PRIOR** |
+| P wave velocity perturbation (**PRIOR_MODE**=1)| Laplacian | **DEV_DVP_PRIOR** |
+| S wave velocity perturbation (**PRIOR_MODE**=2)| Gaussian | **DEV_DVS_PRIOR** |
+| P wave velocity perturbation (**PRIOR_MODE**=2)| Gaussian | **DEV_DVP_PRIOR** |
 | Data noise standard deviation | Truncated Uniform | **SIG_MIN**, **SIG_MAX** |
 
 ### Note
