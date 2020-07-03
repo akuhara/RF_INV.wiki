@@ -87,15 +87,10 @@ A parameter file, in which tuning parameters and path to the other input files a
 #---------------------------------------------------------
 # Velocity model
 #---------------------------------------------------------
-# SEA_DEP (BOREHOLE_DEP): Water depth (km)
-#                         (Borehole depth (km))
+# SEA_DEP: Water depth (km)
 #           Note: Seismic station is assumed to be placed on 
-#                  the seafloor when SEA_DEP > 0.
-#           Note2: BOREHOLE_DEP is optional, which sepcifies
-#                  the station depth relative to the ground 
-#                  surface or seafloor 
-#                  (must be positive value)   
-2.499 0.0
+#                  the seafloor when SEA_DEP > 0.0
+2.499
 # VEL_FILE: Input file for reference velocity model
 #           Format: depth(km)  Vp(km/s)  Vs(km/s)
 #           Note:  Need evenly spaced for depth
